@@ -16,5 +16,6 @@ used for dev in a linux computer, then chage for RPi boards
 `from gpiozero import CPUTemperature `
 
 `cpu = CPUTemperature()`
+
 `print(cpu)`
 

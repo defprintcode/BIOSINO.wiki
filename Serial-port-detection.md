@@ -6,7 +6,8 @@ check usb serial ports
 *** 
 show all current COM ports and conection specifications
 
-cmd / powershell command
+cmd / powershell command  
+
 `mode`
 
 ### Linux method
